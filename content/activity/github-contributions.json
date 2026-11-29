@@ -1,43 +1,8 @@
 {
   "owner": "PIGU-PPPgu",
-  "generatedAt": "2026-11-28T20:19:50.071Z",
-  "totalContributions": 3228,
+  "generatedAt": "2026-11-29T20:20:21.115Z",
+  "totalContributions": 3229,
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "weekday": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "weekday": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "weekday": 2
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "weekday": 3
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "weekday": 4
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "weekday": 5
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "weekday": 6
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1855,8 +1820,13 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0,
+      "count": 1,
       "weekday": 6
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "weekday": 0
     }
   ]
 }
