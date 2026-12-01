@@ -13,7 +13,7 @@
     "Builds are available from :",
     "- Apple Silicon Mac: download the aarch64.dmg, open it, and drag the app into Applications. Official releases do not build for Intel Macs.\n- Linux x64: download the .deb package and install it with your distribution's package manager."
   ],
-  "progress": 33,
+  "progress": 25,
   "goals": [
     "整理项目定位",
     "补充 README 摘要",
@@ -30,12 +30,12 @@
       "url": "https://github.com/PIGU-PPPgu/edupi-desktop"
     }
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "progressEvaluation": {
-    "generatedAt": "2026-12-01",
+    "generatedAt": "2026-12-02",
     "model": "sync-worker-signal-engine",
     "source": "algorithm",
-    "progress": 33,
+    "progress": 25,
     "status": "idea",
     "confidence": "medium",
     "summary": "GitHub sync processed; Pigou OS refreshed the project wiki, progress, status, and sync log signals from repository evidence.",
@@ -74,7 +74,7 @@
     ],
     "evidence": [
       "repo files: 0",
-      "last push: 2026-11-23"
+      "last push: 2026-12-01"
     ],
     "risks": [
       "package.json could not be found or parsed.",
@@ -88,8 +88,8 @@
     ]
   },
   "prioritySuggestion": {
-    "id": "uak7ly",
-    "generatedAt": "2026-12-01",
+    "id": "s5ehlu",
+    "generatedAt": "2026-12-02",
     "model": "sync-worker-priority-signal-engine",
     "source": "algorithm",
     "currentPriority": "medium",
@@ -100,9 +100,9 @@
     "evidence": [
       "no open linked tasks",
       "repo files: 0",
-      "last push: 2026-11-23",
+      "last push: 2026-12-01",
       "strategic OS/workflow signal in project text",
-      "progress evaluation: 33% idea"
+      "progress evaluation: 25% idea"
     ],
     "dimensions": [
       {
