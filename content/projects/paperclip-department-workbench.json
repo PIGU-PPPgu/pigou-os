@@ -29,9 +29,9 @@
       "url": "https://github.com/PIGU-PPPgu/paperclip-department-workbench"
     }
   ],
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "progressEvaluation": {
-    "generatedAt": "2026-12-07",
+    "generatedAt": "2026-12-08",
     "model": "sync-worker-signal-engine",
     "source": "algorithm",
     "progress": 41,
@@ -86,7 +86,7 @@
   },
   "prioritySuggestion": {
     "id": "g5t5he",
-    "generatedAt": "2026-12-07",
+    "generatedAt": "2026-12-08",
     "model": "sync-worker-priority-signal-engine",
     "source": "algorithm",
     "currentPriority": "medium",

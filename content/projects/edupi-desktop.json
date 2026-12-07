@@ -30,9 +30,9 @@
       "url": "https://github.com/PIGU-PPPgu/edupi-desktop"
     }
   ],
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "progressEvaluation": {
-    "generatedAt": "2026-12-07",
+    "generatedAt": "2026-12-08",
     "model": "sync-worker-signal-engine",
     "source": "algorithm",
     "progress": 25,
@@ -74,7 +74,7 @@
     ],
     "evidence": [
       "repo files: 0",
-      "last push: 2026-12-06"
+      "last push: 2026-12-07"
     ],
     "risks": [
       "package.json could not be found or parsed.",
@@ -88,8 +88,8 @@
     ]
   },
   "prioritySuggestion": {
-    "id": "1w2rhhh",
-    "generatedAt": "2026-12-07",
+    "id": "1wcu4bo",
+    "generatedAt": "2026-12-08",
     "model": "sync-worker-priority-signal-engine",
     "source": "algorithm",
     "currentPriority": "medium",
@@ -100,7 +100,7 @@
     "evidence": [
       "no open linked tasks",
       "repo files: 0",
-      "last push: 2026-12-06",
+      "last push: 2026-12-07",
       "strategic OS/workflow signal in project text",
       "progress evaluation: 25% idea"
     ],
