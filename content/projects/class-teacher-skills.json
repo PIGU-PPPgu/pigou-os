@@ -1,7 +1,7 @@
 {
   "slug": "class-teacher-skills",
   "title": "Class Teacher Skills",
-  "status": "building",
+  "status": "paused",
   "priority": "high",
   "summary": "班主任专属 AI 技能仓库，覆盖家校沟通、学生记录、班务台账、数据汇总与确认后外发工作流。",
   "explanation": "这是 Pigou 最贴近真实工作流的 AI skill 集合：把班主任日常事务拆成可确认、可复用、可持续扩展的能力模块。",
@@ -24,20 +24,20 @@
       "url": "https://github.com/PIGU-PPPgu/class-teacher-skills"
     }
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "progressEvaluation": {
-    "generatedAt": "2026-12-25",
+    "generatedAt": "2026-12-26",
     "model": "sync-worker-signal-engine",
     "source": "algorithm",
     "progress": 71,
-    "status": "building",
+    "status": "paused",
     "confidence": "medium",
     "summary": "GitHub sync processed; Pigou OS refreshed the project wiki, progress, status, and sync log signals from repository evidence.",
     "rationale": "The sync pipeline applied local repository, wiki, task, image, and log signals after refreshing GitHub data.",
     "dimensions": [
       {
         "name": "product_readiness",
-        "score": 16,
+        "score": 10,
         "max": 25,
         "reason": "Project status, launch wording, and product surface signals."
       },
@@ -82,21 +82,22 @@
     ]
   },
   "prioritySuggestion": {
-    "id": "11mnbp8",
-    "generatedAt": "2026-12-25",
+    "id": "tuj9kn",
+    "generatedAt": "2026-12-26",
     "model": "sync-worker-priority-signal-engine",
     "source": "algorithm",
     "currentPriority": "high",
     "suggestedPriority": "low",
     "confidence": "medium",
-    "score": 34,
-    "rationale": "综合分 34/100，建议为 low。这个值来自任务紧急度、近期动量、战略相关性、成熟/影响证据和停滞惩罚；它只是候选建议，只有 apply 后才会改项目 priority。",
+    "score": 12,
+    "rationale": "综合分 12/100，建议为 low。这个值来自任务紧急度、近期动量、战略相关性、成熟/影响证据和停滞惩罚；它只是候选建议，只有 apply 后才会改项目 priority。",
     "evidence": [
       "no open linked tasks",
       "repo files: 247",
       "last push: 2026-07-27",
       "strategic OS/workflow signal in project text",
-      "progress evaluation: 71% building"
+      "status penalty: paused",
+      "progress evaluation: 71% paused"
     ],
     "dimensions": [
       {
@@ -113,7 +114,7 @@
       },
       {
         "name": "strategic_fit",
-        "score": 38,
+        "score": 20,
         "max": 100,
         "reason": "Current lifecycle state plus Pigou OS/workflow/life-state relevance."
       },
@@ -125,7 +126,7 @@
       },
       {
         "name": "staleness_penalty",
-        "score": 0,
+        "score": 18,
         "max": 100,
         "reason": "Paused, archived, or stale projects should cool down unless other signals are strong."
       }

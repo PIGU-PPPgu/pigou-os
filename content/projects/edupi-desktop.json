@@ -30,9 +30,9 @@
       "url": "https://github.com/PIGU-PPPgu/edupi-desktop"
     }
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "progressEvaluation": {
-    "generatedAt": "2026-12-25",
+    "generatedAt": "2026-12-26",
     "model": "sync-worker-signal-engine",
     "source": "algorithm",
     "progress": 25,
@@ -89,7 +89,7 @@
   },
   "prioritySuggestion": {
     "id": "1rufeh1",
-    "generatedAt": "2026-12-25",
+    "generatedAt": "2026-12-26",
     "model": "sync-worker-priority-signal-engine",
     "source": "algorithm",
     "currentPriority": "medium",
