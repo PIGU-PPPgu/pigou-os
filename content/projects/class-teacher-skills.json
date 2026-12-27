@@ -7,7 +7,7 @@
   "explanation": "这是 Pigou 最贴近真实工作流的 AI skill 集合：把班主任日常事务拆成可确认、可复用、可持续扩展的能力模块。",
   "domain": "teacher-agent",
   "source": "github:PIGU-PPPgu/class-teacher-skills",
-  "progress": 63,
+  "progress": 58,
   "goals": [
     "沉淀班主任高频事务 skill",
     "建立确认后外发的安全工作流",
@@ -24,12 +24,12 @@
       "url": "https://github.com/PIGU-PPPgu/class-teacher-skills"
     }
   ],
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "progressEvaluation": {
-    "generatedAt": "2026-12-27",
+    "generatedAt": "2026-12-28",
     "model": "sync-worker-signal-engine",
     "source": "algorithm",
-    "progress": 63,
+    "progress": 58,
     "status": "paused",
     "confidence": "medium",
     "summary": "GitHub sync processed; Pigou OS refreshed the project wiki, progress, status, and sync log signals from repository evidence.",
@@ -82,8 +82,8 @@
     ]
   },
   "prioritySuggestion": {
-    "id": "1hfwac7",
-    "generatedAt": "2026-12-27",
+    "id": "17ofo73",
+    "generatedAt": "2026-12-28",
     "model": "sync-worker-priority-signal-engine",
     "source": "algorithm",
     "currentPriority": "high",
@@ -97,7 +97,7 @@
       "last push: 2026-07-27",
       "strategic OS/workflow signal in project text",
       "status penalty: paused",
-      "progress evaluation: 63% paused"
+      "progress evaluation: 58% paused"
     ],
     "dimensions": [
       {
