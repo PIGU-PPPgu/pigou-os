@@ -25,9 +25,9 @@
       "url": "https://github.com/PIGU-PPPgu/teacher-research-project"
     }
   ],
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "progressEvaluation": {
-    "generatedAt": "2027-01-01",
+    "generatedAt": "2027-01-02",
     "model": "sync-worker-signal-engine",
     "source": "algorithm",
     "progress": 39,
@@ -84,7 +84,7 @@
   },
   "prioritySuggestion": {
     "id": "1vjhopt",
-    "generatedAt": "2027-01-01",
+    "generatedAt": "2027-01-02",
     "model": "sync-worker-priority-signal-engine",
     "source": "algorithm",
     "currentPriority": "medium",
